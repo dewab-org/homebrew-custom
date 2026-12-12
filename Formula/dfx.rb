@@ -5,28 +5,28 @@
 class Dfx < Formula
   desc "A df replacement for macOS and Linux that reports APFS usage correctly"
   homepage "https://github.com/dewab-org/dfx"
-  version "0.3.0"
+  version "0.4.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/dewab-org/dfx/releases/download/v0.3.0/dfx_0.3.0_darwin_arm64.tar.gz"
-      sha256 "e89bcb8f29cbb06c449e6f4e1ccc6bc683adbe9c682e5ebdff2fa41da52fad3d"
+      url "https://github.com/dewab-org/dfx/releases/download/v0.4.0/dfx_0.4.0_darwin_arm64.tar.gz"
+      sha256 "422fe29da6761fe6292cec113f5d1fc26d83ab3a5c4a26e25e9c88f921fc029a"
     end
     on_intel do
-      url "https://github.com/dewab-org/dfx/releases/download/v0.3.0/dfx_0.3.0_darwin_amd64.tar.gz"
-      sha256 "906bff0330d0f9d12d75146638b138df3641201006db1837488fa3fd1b8d67f1"
+      url "https://github.com/dewab-org/dfx/releases/download/v0.4.0/dfx_0.4.0_darwin_amd64.tar.gz"
+      sha256 "8608db9ad137a1ba1b0585a34c162021fc88d3280c05f841827269f355cbec98"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/dewab-org/dfx/releases/download/v0.3.0/dfx_0.3.0_linux_arm64.tar.gz"
-      sha256 "d48ba6a49d975c9e77081dda0b37f9988f7d6f49cff2c0ee71fcdd88795c0406"
+      url "https://github.com/dewab-org/dfx/releases/download/v0.4.0/dfx_0.4.0_linux_arm64.tar.gz"
+      sha256 "929ad53a2a5f7ddbe605f8a2753c345a550ae2ae67455d3b8e1ad22bd2b33082"
     end
     on_intel do
-      url "https://github.com/dewab-org/dfx/releases/download/v0.3.0/dfx_0.3.0_linux_amd64.tar.gz"
-      sha256 "3aa0608e9c3f4dcf86d943f8c2216bc3eb6f0024037f444ece504e7adfb6c77b"
+      url "https://github.com/dewab-org/dfx/releases/download/v0.4.0/dfx_0.4.0_linux_amd64.tar.gz"
+      sha256 "ea3d470d62c1ad2787f8b5925d95b8342a9c2dcff480661fbada6b258ee5c3be"
     end
   end
 
